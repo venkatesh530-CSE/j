@@ -1,0 +1,42 @@
+package prog11;
+
+import java.util.Scanner;
+public class program11 {
+ public static void main(String[] args) {
+ Scanner sc = new Scanner(System.in);
+ System.out.print("Enter the order N: ");
+ int n = sc.nextInt();
+ int[][] a = new int[n][n];
+ int[][] b = new int[n][n];
+ int[][] c = new int[n][n];
+ // Read first matrix
+ System.out.println("Enter elements of first matrix:");
+ for (int i = 0; i < n; i++) {
+ for (int j = 0; j < n; j++) {
+ a[i][j] = sc.nextInt();
+ }
+ }
+ // Read second matrix
+ System.out.println("Enter elements of second matrix:");
+ for (int i = 0; i < n; i++) {
+ for (int j = 0; j < n; j++) {
+ b[i][j] = sc.nextInt();
+ }
+ }
+ // Matrix addition
+ for (int i = 0; i < n; i++) {
+ for (int j = 0; j < n; j++) {
+ c[i][j] = a[i][j] + b[i][j];
+ }
+ }
+ // Display result
+ System.out.println("Sum of two matrices:");
+ for (int i = 0; i < n; i++) {
+ for (int j = 0; j < n; j++) {
+ System.out.print(c[i][j] + " ");
+ }
+ System.out.println();
+ }
+ sc.close();
+ }
+}
